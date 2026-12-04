@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pseudo-classes and Pseudo-elements</title>
+  <style>
+    body { font-family: Arial; }
+
+    /* Pseudo-classes */
+    a:link { color: blue; }
+    a:visited { color: purple; }
+    a:hover { color: red; text-decoration: underline; }
+    a:active { color: orange; }
+
+    input:focus { background-color: lightyellow; }
+
+    li:first-child { font-weight: bold; }
+    li:last-child { color: green; }
+    li:nth-child(2) { color: red; }
+
+    /* Pseudo-elements */
+    p::first-letter { font-size: 30px; color: darkred; }
+    p::first-line { font-weight: bold; }
+
+    h2::before { content: "★ "; color: gold; }
+    h2::after { content: " ★"; color: gold; }
+
+    .required::after { content: " *"; color: red; }
+  </style>
+</head>
+<body>
+  <h2>Pseudo Demo</h2>
+  <p>This paragraph shows the first-letter and first-line
+     pseudo-elements.</p>
+
+  <a href="https://www.example.com">Hover over this link</a>
+
+  <ul>
+    <li>First item</li>
+    <li>Second item</li>
+    <li>Third item</li>
+    <li>Last item</li>
+  </ul>
+
+  <label class="required">Name</label>
+  <input type="text" placeholder="Click to focus">
+</body>
+</html>
+
+
+

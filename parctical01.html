@@ -1,0 +1,19 @@
+Client–Server Architecture: the client (web browser) sends a request over the Internet to a server (web server) that stores the website. The server processes the request and sends back a response (HTML, CSS, images, etc.), which the browser renders. Communication follows the HTTP protocol (request/response model).
+Steps performed: (1) Open the webpage in the browser. (2) Press F12 to open Developer Tools and select the Network tab. (3) Reload the page (Ctrl+R). (4) Click the first request (the HTML document) and study the General, Request Headers and Response Headers sections.
+
+HTTP Request (client → server):
+GET /site/e05/index.html HTTP/1.1
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/141.0.7390.37 Safari/537.36
+Sec-Ch-Ua: "HeadlessChrome";v="141", "Not?A_Brand";v="8", "Chromium";v="141"
+Sec-Ch-Ua-Mobile: ?0
+Sec-Ch-Ua-Platform: "Linux"
+
+HTTP Response (server → client):
+HTTP/1.1 200 OK
+Content-Length: 878
+Content-Type: text/html
+Date: Mon, 19 Oct 2026 11:46:17 GMT
+Last-Modified: Mon, 19 Oct 2026 11:44:35 GMT
+Server: SimpleHTTP/0.6 Python/3.12.3

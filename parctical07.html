@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Registration with Validation</title>
+</head>
+<body>
+  <h1>Student Registration Form</h1>
+  <form action="#" method="post">
+    Name (required, 3 to 20 letters):<br>
+    <input type="text" name="name" required minlength="3"
+           maxlength="20"><br><br>
+
+    Email:<br>
+    <input type="email" name="email" required><br><br>
+
+    Password (minimum 6 characters):<br>
+    <input type="password" name="pass" required minlength="6"><br><br>
+
+    Mobile (10 digits):<br>
+    <input type="text" name="mobile" required pattern="[0-9]{10}"
+           title="Enter a 10 digit mobile number"><br><br>
+
+    Age (17 to 30):<br>
+    <input type="number" name="age" min="17" max="30" required><br><br>
+
+    Date of Birth:<br>
+    <input type="date" name="dob" required><br><br>
+
+    <input type="submit" value="Register">
+  </form>
+</body>
+</html>

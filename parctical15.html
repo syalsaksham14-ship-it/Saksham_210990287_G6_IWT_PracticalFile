@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <!-- Viewport meta tag for responsive design -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>News Portal</title>
+  <style>
+    body { margin: 0; font-family: Arial; font-size: 1rem; }
+    header { background: #b30000; color: white;
+             padding: 3vh 2vw; text-align: center; }
+    .container { display: flex; flex-wrap: wrap; padding: 2%; }
+    .news { width: 100%; padding: 10px; box-sizing: border-box; }
+
+    /* Tablet: 2 columns */
+    @media (min-width: 600px) {
+      .news { width: 50%; }
+    }
+    /* Desktop: 3 columns */
+    @media (min-width: 1000px) {
+      .news { width: 33.33%; }
+      header { font-size: 1.5em; }
+    }
+  </style>
+</head>
+<body>
+  <header><h1>Daily News</h1></header>
+  <div class="container">
+    <div class="news"><h3>Sports</h3><p>India wins the match.</p></div>
+    <div class="news"><h3>Weather</h3><p>Rain expected today.</p></div>
+    <div class="news"><h3>Education</h3><p>Exam dates announced.</p></div>
+    <div class="news"><h3>Tech</h3><p>New phone launched.</p></div>
+    <div class="news"><h3>Business</h3><p>Markets are up.</p></div>
+    <div class="news"><h3>Health</h3><p>Stay hydrated.</p></div>
+  </div>
+</body>
+</html>

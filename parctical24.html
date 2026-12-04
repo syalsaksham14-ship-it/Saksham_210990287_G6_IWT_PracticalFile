@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Official website of ABC College">
+  <title>ABC College</title>
+  <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-md navbar-dark bg-primary">
+    <div class="container">
+      <a class="navbar-brand" href="#">ABC College</a>
+      <button class="navbar-toggler" type="button"
+              data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#courses">Courses</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header id="home" class="hero text-center text-white">
+    <h1>Welcome to ABC College</h1>
+    <p>Learn. Grow. Succeed.</p>
+    <a href="#courses" class="btn btn-light">Explore Courses</a>
+  </header>
+
+  <main class="container my-4" id="courses">
+    <h2 class="text-center mb-4">Our Courses</h2>
+    <div class="row">
+      <div class="col-md-4 mb-3">
+        <div class="card card-hover">
+          <div class="card-body">
+            <h5 class="card-title">B.E. CSE</h5>
+            <p class="card-text">Computer Science and Engineering.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 mb-3">
+        <div class="card card-hover">
+          <div class="card-body">
+            <h5 class="card-title">B.E. ECE</h5>
+            <p class="card-text">Electronics and Communication.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 mb-3">
+        <div class="card card-hover">
+          <div class="card-body">
+            <h5 class="card-title">B.E. ME</h5>
+            <p class="card-text">Mechanical Engineering.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <section class="container mb-5" id="contact">
+    <h2 class="text-center mb-3">Contact Us</h2>
+    <form class="col-md-6 mx-auto">
+      <div class="mb-3">
+        <label for="n" class="form-label">Name</label>
+        <input type="text" id="n" class="form-control" required>
+      </div>
+      <div class="mb-3">
+        <label for="e" class="form-label">Email</label>
+        <input type="email" id="e" class="form-control" required>
+      </div>
+      <div class="mb-3">
+        <label for="m" class="form-label">Message</label>
+        <textarea id="m" class="form-control" rows="3"></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary">Send</button>
+    </form>
+  </section>
+
+  <footer class="bg-dark text-white text-center p-3">
+    &copy; 2026 ABC College
+  </footer>
+
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+  </script>
+</body>
+</html>
+
+/* ===== style.css ===== */
+.hero {
+  background-color: #0d6efd;
+  padding: 80px 20px;
+}
+.card-hover {
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.card-hover:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 15px gray;
+}
+

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSE Department - Updated</title>
+  <style>
+    body{font-family:Arial,sans-serif;margin:0}
+    header{background:#1a3c8c;color:#fff;padding:18px 24px}
+    nav{background:#e8eefc;padding:10px 24px}
+    nav a{margin-right:16px;color:#1a3c8c;font-weight:bold}
+    main{padding:20px 24px;max-width:800px}
+  </style>
+</head>
+<body>
+  <header><h1>Department of CSE</h1></header>
+  <nav><a href="index.html">Home</a><a href="courses.html">Courses</a><a href="contact.html">Contact</a></nav>
+  <main>
+    <h2>Notice Board (updated 19 Oct 2026)</h2>
+    <ul>
+      <li>Practical file submission: last week of October</li>
+      <li>Mini project demo: November</li>
+    </ul>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGUPqr6iu2yuj1GERKRvjmYdl11ScnhC6k0A0r5QPUAQ&s=10
+" alt="Campus view" width="420">
+  </main>
+</body>
+</html>
+
+check_links.py (broken link checker)
+import re, os, sys
+folder = sys.argv[1]
+bad = 0
+for f in sorted(os.listdir(folder)):
+    if not f.endswith(".html"): continue
+    html = open(os.path.join(folder, f)).read()
+    for link in re.findall(r'(?:href|src)="([^"#:]+)"', html):
+        if not os.path.exists(os.path.join(folder, link)):
+            print(f"BROKEN  {f}: {link}"); bad += 1
+print("Total broken links:", bad)
+

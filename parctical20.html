@@ -1,0 +1,52 @@
+<!-- Step 1: Webpage with errors (before correction)-->
+<html>
+<head>
+  <title>College Website
+  <style>
+    .menu { display: flex; justify-content: center }
+    h1 { color: blue text-align: center; }
+    p { font-size: 16 }
+  </style>
+</head>
+<body>
+  <h1>Welcome to College</h1>
+  <div class="menu">
+    <a href="abot.html">About</a>
+    <a href="contact.htm">Contact</a>
+  </div>
+  <img src="college.jpg">
+  <p>We offer many courses.
+</body>
+
+<!--Errors found: missing </title>, missing semicolons in CSS, missing unit 'px' for font-size, wrong link names (abot.html, contact.htm), missing DOCTYPE, lang and meta charset, missing alt attribute in img, unclosed <p> and missing </html>.
+Step 2: Corrected code (after correction)-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>College Website</title>
+  <style>
+    .menu { display: flex; justify-content: center; }
+    .menu a { margin: 0 10px; }
+    h1 { color: blue; text-align: center; }
+    p { font-size: 16px; }
+  </style>
+</head>
+<body>
+  <h1>Welcome to College</h1>
+  <div class="menu">
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </div>
+  <img src="college.jpg" alt="College building" width="300">
+  <p>We offer many courses.</p>
+</body>
+</html>
+
+<!-- Steps to find and fix errors using Browser Developer Tools:
+1. Open the page in Chrome and press F12.
+2. Console tab: check red error messages (for example 404 for missing files).
+3. Network tab: reload the page and look for requests with status 404 (broken links).
+4. Elements tab: inspect the misaligned element and check its CSS in the Styles panel; edit values live to test the fix.
+5. Apply the fixes in the code and save the file.
+6. Validate the HTML at validator.w3.org and the CSS at jigsaw.w3.org/css-validator. The corrected code shows no errors.-->

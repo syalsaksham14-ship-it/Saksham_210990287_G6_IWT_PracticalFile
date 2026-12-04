@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Profile</title>
+  <style>
+    /* Inheritance: all text inherits this font and color */
+    body { font-family: Arial; color: darkblue; }
+
+    /* Element selector */
+    h1 { color: black; }
+
+    /* Class selector */
+    .info { background-color: lightgray; padding: 5px; }
+
+    /* ID selector */
+    #name { color: red; }
+
+    /* Attribute selector */
+    input[type="text"] { border: 2px solid green; }
+
+    /* Combined (descendant) selector */
+    div p { font-style: italic; }
+
+    /* Specificity: id > class > element */
+    p { color: blue; }
+    .info { color: orange; }
+    #special { color: purple; }
+  </style>
+</head>
+<body>
+  <h1>Student Profile</h1>
+  <p id="Saksham Syal">Name: Saksham Syal</p>
+  <p class="info">Roll No: 2610990287</p>
+  <p id="special" class="info">Specificity: saksham0287.becse26@chitkara.edu.in </p>
+  <div>
+    <p>Course: B.E. CSE </p>
+  </div>
+  <form>
+    <input type="text" placeholder="Enter city">
+  </form>
+</body>
+</html>

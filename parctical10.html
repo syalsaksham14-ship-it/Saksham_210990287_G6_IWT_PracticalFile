@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+  <head>
+  <title>Accessible Student Portal</title>
+  <style>
+    body { font-family: Arial; font-size: 18px; color: #222; }
+    a:focus, input:focus, button:focus {
+      outline: 3px solid orange;
+    }
+  </style>
+</head>
+<body>
+  <!-- Skip link for keyboard users -->
+  <a href="#main">Skip to main content</a>
+
+  <header>
+    <h1>Student Portal</h1>
+    <nav aria-label="Main menu">
+      <a href="#main">Home</a> |
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <h2>Campus</h2>
+    <img src="campus.jpg" alt="Main building of the college campus"
+         width="300">
+
+    <h2 id="contact">Contact Form</h2>
+    <form action="#" method="post">
+      <label for="name">Full Name:</label><br>
+      <input type="text" id="name" name="name" required><br><br>
+
+      <label for="email">Email:</label><br>
+      <input type="email" id="email" name="email" required><br><br>
+
+      <label for="msg">Message:</label><br>
+      <textarea id="msg" name="msg" rows="3" cols="30"></textarea>
+      <br><br>
+
+      <button type="submit">Send</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Student Portal</p>
+  </footer>
+</body>
+</html>
+

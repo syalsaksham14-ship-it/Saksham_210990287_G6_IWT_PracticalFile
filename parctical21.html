@@ -1,0 +1,32 @@
+<!--Step 1: Webpage used for testing (index.html)-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Event</title>
+  <link rel="stylesheet" href="style.min.css">
+</head>
+<body>
+  <h1>Tech Fest 2026</h1>
+  <img src="event-small.webp" alt="Tech fest stage"
+       width="400" height="250" loading="lazy">
+  <video width="400" controls preload="none" poster="poster.webp">
+    <source src="event.mp4" type="video/mp4">
+  </video>
+  <p>Join us for coding contests, robotics and more.</p>
+</body>
+</html>
+
+<!--Step 2: Optimized CSS (style.min.css - spaces and comments removed)
+body{font-family:Arial;margin:0;padding:10px}h1{text-align:center;color:navy}img,video{max-width:100%;height:auto}
+
+Steps for testing and optimization:
+1. Test the page in Chrome, Firefox and Edge and compare how it looks.
+2. Press F12 and click the Toggle Device Toolbar icon to test on mobile, tablet and desktop sizes.
+3. Note issues such as images overflowing the screen or layout breaking (fixed using max-width: 100% and responsive CSS).
+4. Compress images with TinyPNG/Squoosh and convert them to WebP format; use width and height attributes.
+5. Minify the CSS file (remove spaces and comments) using cssminifier.com.
+6. Use loading="lazy" for images and preload="none" for video so that they load only when needed.
+7. Open the Network tab and compare page size and load time before and after optimization. Run Lighthouse (Lighthouse tab in Developer Tools) to check the performance score.
+

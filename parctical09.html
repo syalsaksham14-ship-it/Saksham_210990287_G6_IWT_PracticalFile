@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Portal</title>
+  <style>
+    body { font-family: Arial; margin: 0; background: #f4f4f4; }
+    nav { background: #003366; padding: 10px; }
+    nav a { color: white; margin-right: 15px; text-decoration: none; }
+    nav a:hover { text-decoration: underline; }
+    section { background: white; margin: 15px; padding: 15px; }
+    button { background: #003366; color: white; padding: 8px 16px;
+             border: none; cursor: pointer; }
+    button:hover { background: #0055aa; }
+    #msg { color: green; font-weight: bold; }
+    #msg { display: none; }
+    #feedback form:has(#submitted:checked):valid + #msg { display: block; }
+    #submitted { position: absolute; opacity: 0; }
+    #feedback label.submit {
+      display: inline-block; background: #003366; color: white;
+      padding: 8px 16px; cursor: pointer;
+    }
+    #feedback label.submit:hover { background: #0055aa; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#courses">Courses</a>
+    <a href="#feedback">Feedback</a>
+  </nav>
+
+  <section id="home">
+    <h2>Welcome to the Student Portal</h2>
+    <p>Check your courses and give feedback here.</p>
+    <button onclick="alert('Welcome!')">Get Started</button>
+  </section>
+
+  <section id="courses">
+    <h2>My Courses</h2>
+    <ul>
+      <li>Web Technologies</li>
+      <li>Programming in C</li>
+    </ul>
+  </section>
+
+  <section id="feedback">
+    <h2>Feedback Form</h2>
+    <form>
+      <label>Name:</label><br>
+      <input type="text" required><br><br>
+      <label>Feedback:</label><br>
+      <textarea rows="3" cols="30" required></textarea><br><br>
+      <input type="checkbox" id="submitted">
+      <label class="submit" for="submitted">Submit</label>
+    </form>
+    <p id="msg">Thank you! Your feedback has been submitted.</p>
+  </section>
+
+</body>
+</html>

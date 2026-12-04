@@ -1,0 +1,48 @@
+<!-- ===== File 1: index.html ===== -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Types</title>
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Internal CSS -->
+  <style>
+    h2 { color: green; font-family: Verdana; }
+    .note { background-color: lightyellow; font-size: 18px; }
+    #main { width: 80%; }
+  </style>
+</head>
+<body>
+  <h1>External CSS Heading</h1>
+  <h2>Internal CSS Heading</h2>
+  <p id="main" class="note">This paragraph uses internal CSS
+     (class and id selectors).</p>
+
+  <!-- Inline CSS -->
+  <p style="color: red; font-size: 20px; text-align: center;">
+    This paragraph uses inline CSS.</p>
+
+  <p>Normal paragraph styled by the external CSS.</p>
+</body>
+</html>
+
+/* ===== File 2: style.css ===== */
+body {
+  background-color: #f0f8ff;
+  font-family: Arial, sans-serif;
+}
+h1 {
+  color: navy;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+p {
+  font-size: 16px;
+  line-height: 1.5;
+  color: #333333;
+}
+
